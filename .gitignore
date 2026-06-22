@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+input/
+output/
+audit_log.csv
+*.log
+*.txt
